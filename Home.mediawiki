@@ -15,4 +15,3 @@ Ordem	Obrigatório	Campo	Descrição
 13	*	created_at	Timestamp da data de criação do token QRPague.
 14		valid_until	Timestamp da data de expiração do token. Quando não informado significa que o token não expira.
 14	*	assinatura	Hash (ECDSA) da assinatura efetuada pela instituição financeira que gerou o token.
-
